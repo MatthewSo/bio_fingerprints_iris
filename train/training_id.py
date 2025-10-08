@@ -1,0 +1,2 @@
+def create_training_id(model_generator, batch_size, learning_rate, embedding_dim, margin, key):
+    return f"{key}_{model_generator.__name__}_bs{batch_size}_lr{learning_rate}_ed{embedding_dim}_m{margin}"
